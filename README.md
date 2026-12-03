@@ -53,8 +53,8 @@ Select the best architecture for your needs directly from the dashboard:
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/Chaitanyajagan/deepfake-detection-main.git
-    cd deepfake-detection-main
+    git clone https://github.com/Chaitanyajagan/deepfake-detection.git
+    cd deepfake-detection
     ```
 
 2.  **Set Up Environment**
